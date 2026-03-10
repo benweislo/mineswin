@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <title>MINESWIN</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💎</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="app">
+    <header>
+      <div class="header-row">
+        <h1>MINE<span class="accent">$</span>WIN</h1>
+        <span id="level-badge" class="level-badge level-1">LVL 1</span>
+        <button id="sound-toggle" class="header-btn" title="Toggle sound">🔊</button>
+      </div>
+      <div id="credits-display">
+        <span class="credits-label">CREDITS</span>
+        <span id="credits-value">300</span>
+      </div>
+    </header>
+
+    <!-- Betting Phase -->
+    <div id="betting-panel">
+      <p class="panel-subtitle">Choose your risk</p>
+    </div>
+
+    <!-- Playing Phase: Game Header -->
+    <div id="game-header">
+      <div class="game-stat">
+        <span class="stat-label">💎</span>
+        <span class="stat-value green" id="diamond-count">0/0</span>
+      </div>
+      <div class="game-stat">
+        <span class="stat-label">MULT</span>
+        <span class="stat-value purple" id="current-mult">x1.00</span>
+      </div>
+      <div class="game-stat main">
+        <span class="stat-label">WIN</span>
+        <span class="stat-value gold" id="potential-win">0</span>
+      </div>
+      <div class="game-stat">
+        <span class="stat-label">NEXT</span>
+        <span class="stat-value green" id="next-mult">--</span>
+      </div>
+    </div>
+
+    <!-- Risk Meter -->
+    <div id="risk-meter">
+      <div id="risk-fill"></div>
+      <span id="risk-label">-- SAFE</span>
+    </div>
+
+    <!-- Grid -->
+    <div id="grid-container"></div>
+
+    <!-- Cash Out -->
+    <div id="action-panel">
+      <button class="action-btn" id="cashout-btn">CASH OUT</button>
+    </div>
+
+    <!-- Game Over -->
+    <div id="gameover-panel">
+      <h2>GAME OVER</h2>
+      <p class="go-subtitle">Not enough credits...</p>
+      <div id="gameover-stats"></div>
+      <button id="restart-btn">RESTART</button>
+    </div>
+
+    <!-- Stats Bar -->
+    <div id="stats-bar">
+      <span class="stat" id="stat-games">GAMES: 0</span>
+      <span class="stat" id="stat-wins">WINS: 0</span>
+      <span class="stat" id="stat-best">BEST: 0</span>
+    </div>
+
+    <!-- Rules Button -->
+    <button id="rules-btn" class="rules-footer-btn">RULES</button>
+
+    <!-- Rules Modal -->
+    <div id="rules-overlay">
+      <div id="rules-modal">
+        <div class="rules-title">RULES</div>
+        <div class="rules-body">
+          <p>💎 Find <strong>diamonds</strong> to increase your multiplier.</p>
+          <p>💣 Hit a <strong>mine</strong> and you lose your bet + penalty.</p>
+          <p>· <strong>Empty</strong> cells are safe but give no reward.</p>
+          <p>Cash out anytime after finding a diamond.</p>
+          <p>More diamonds = higher multiplier = bigger win.</p>
+          <p>Higher tiers = more mines = more risk = more reward.</p>
+        </div>
+        <button id="rules-close" class="rules-close-btn">GOT IT</button>
+      </div>
+    </div>
+
+    <!-- Message Overlay -->
+    <div id="message"></div>
+  </div>
+
+  <script src="js/devlog.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

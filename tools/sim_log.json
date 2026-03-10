@@ -1,0 +1,8787 @@
+{
+  "timestamp": "2026-03-10T13:39:45.478Z",
+  "version": "v4 (progressive unlock)",
+  "numSessions": 300,
+  "tiers": {
+    "bronze": {
+      "name": "Bronze",
+      "cost": 10,
+      "gridSize": 4,
+      "mines": 2,
+      "diamonds": 3,
+      "penaltyRate": 0
+    },
+    "silver": {
+      "name": "Silver",
+      "cost": 25,
+      "gridSize": 5,
+      "mines": 4,
+      "diamonds": 4,
+      "penaltyRate": 0.15
+    },
+    "gold": {
+      "name": "Gold",
+      "cost": 50,
+      "gridSize": 6,
+      "mines": 7,
+      "diamonds": 5,
+      "penaltyRate": 0.25
+    },
+    "diamond": {
+      "name": "Diamond",
+      "cost": 100,
+      "gridSize": 7,
+      "mines": 14,
+      "diamonds": 5,
+      "penaltyRate": 0.35
+    }
+  },
+  "unlocks": {
+    "bronze": 0,
+    "silver": 400,
+    "gold": 700,
+    "diamond": 1200
+  },
+  "houseEdge": 0.01,
+  "sessionResults": [
+    {
+      "strategy": "one_diamond",
+      "games": 1132,
+      "wins": 553,
+      "losses": 579,
+      "winRate": "48.9",
+      "finalCredits": 4,
+      "maxCredits": 1860,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 427,
+      "wins": 220,
+      "losses": 207,
+      "winRate": "51.5",
+      "finalCredits": 1,
+      "maxCredits": 476,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1061,
+      "wins": 614,
+      "losses": 447,
+      "winRate": "57.9",
+      "finalCredits": 3,
+      "maxCredits": 1509,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 246,
+      "wins": 145,
+      "losses": 101,
+      "winRate": "58.9",
+      "finalCredits": 2,
+      "maxCredits": 1200,
+      "avgClicks": "2.6",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 5000,
+      "wins": 1562,
+      "losses": 3438,
+      "winRate": "31.2",
+      "finalCredits": 11787,
+      "maxCredits": 15851,
+      "avgClicks": "2.6",
+      "avgDiamonds": "0.3",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": false
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1589,
+      "wins": 572,
+      "losses": 1017,
+      "winRate": "36.0",
+      "finalCredits": 0,
+      "maxCredits": 11233,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 2868,
+      "wins": 1673,
+      "losses": 1195,
+      "winRate": "58.3",
+      "finalCredits": 4,
+      "maxCredits": 504,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 306,
+      "wins": 143,
+      "losses": 163,
+      "winRate": "46.7",
+      "finalCredits": 1,
+      "maxCredits": 794,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 910,
+      "wins": 513,
+      "losses": 397,
+      "winRate": "56.4",
+      "finalCredits": 5,
+      "maxCredits": 580,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 585,
+      "wins": 327,
+      "losses": 258,
+      "winRate": "55.9",
+      "finalCredits": 0,
+      "maxCredits": 525,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 548,
+      "wins": 282,
+      "losses": 266,
+      "winRate": "51.5",
+      "finalCredits": 1,
+      "maxCredits": 1206,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 463,
+      "wins": 207,
+      "losses": 256,
+      "winRate": "44.7",
+      "finalCredits": 2,
+      "maxCredits": 2474,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1435,
+      "wins": 469,
+      "losses": 966,
+      "winRate": "32.7",
+      "finalCredits": 1,
+      "maxCredits": 8609,
+      "avgClicks": "2.6",
+      "avgDiamonds": "0.3",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1437,
+      "wins": 723,
+      "losses": 714,
+      "winRate": "50.3",
+      "finalCredits": 4,
+      "maxCredits": 2020,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 148,
+      "wins": 74,
+      "losses": 74,
+      "winRate": "50.0",
+      "finalCredits": 3,
+      "maxCredits": 478,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 241,
+      "wins": 124,
+      "losses": 117,
+      "winRate": "51.5",
+      "finalCredits": 2,
+      "maxCredits": 1031,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 176,
+      "wins": 90,
+      "losses": 86,
+      "winRate": "51.1",
+      "finalCredits": 4,
+      "maxCredits": 529,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 580,
+      "wins": 291,
+      "losses": 289,
+      "winRate": "50.2",
+      "finalCredits": 5,
+      "maxCredits": 1753,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1091,
+      "wins": 368,
+      "losses": 723,
+      "winRate": "33.7",
+      "finalCredits": 8,
+      "maxCredits": 4857,
+      "avgClicks": "2.5",
+      "avgDiamonds": "0.3",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 427,
+      "wins": 234,
+      "losses": 193,
+      "winRate": "54.8",
+      "finalCredits": 8,
+      "maxCredits": 300,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 408,
+      "wins": 206,
+      "losses": 202,
+      "winRate": "50.5",
+      "finalCredits": 1,
+      "maxCredits": 476,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 455,
+      "wins": 252,
+      "losses": 203,
+      "winRate": "55.4",
+      "finalCredits": 7,
+      "maxCredits": 1457,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 533,
+      "wins": 294,
+      "losses": 239,
+      "winRate": "55.2",
+      "finalCredits": 0,
+      "maxCredits": 946,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 188,
+      "wins": 105,
+      "losses": 83,
+      "winRate": "55.9",
+      "finalCredits": 4,
+      "maxCredits": 404,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 2359,
+      "wins": 794,
+      "losses": 1565,
+      "winRate": "33.7",
+      "finalCredits": 3,
+      "maxCredits": 10907,
+      "avgClicks": "2.6",
+      "avgDiamonds": "0.3",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 385,
+      "wins": 210,
+      "losses": 175,
+      "winRate": "54.5",
+      "finalCredits": 5,
+      "maxCredits": 1581,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1023,
+      "wins": 509,
+      "losses": 514,
+      "winRate": "49.8",
+      "finalCredits": 3,
+      "maxCredits": 1151,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1076,
+      "wins": 398,
+      "losses": 678,
+      "winRate": "37.0",
+      "finalCredits": 4,
+      "maxCredits": 5152,
+      "avgClicks": "2.6",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 4819,
+      "wins": 1400,
+      "losses": 3419,
+      "winRate": "29.1",
+      "finalCredits": 3,
+      "maxCredits": 12111,
+      "avgClicks": "2.5",
+      "avgDiamonds": "0.3",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 484,
+      "wins": 218,
+      "losses": 266,
+      "winRate": "45.0",
+      "finalCredits": 5,
+      "maxCredits": 3117,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 423,
+      "wins": 174,
+      "losses": 249,
+      "winRate": "41.1",
+      "finalCredits": 2,
+      "maxCredits": 2683,
+      "avgClicks": "2.6",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1106,
+      "wins": 607,
+      "losses": 499,
+      "winRate": "54.9",
+      "finalCredits": 5,
+      "maxCredits": 2169,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1781,
+      "wins": 1007,
+      "losses": 774,
+      "winRate": "56.5",
+      "finalCredits": 5,
+      "maxCredits": 555,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 290,
+      "wins": 151,
+      "losses": 139,
+      "winRate": "52.1",
+      "finalCredits": 3,
+      "maxCredits": 578,
+      "avgClicks": "3.0",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 320,
+      "wins": 168,
+      "losses": 152,
+      "winRate": "52.5",
+      "finalCredits": 0,
+      "maxCredits": 1733,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 405,
+      "wins": 207,
+      "losses": 198,
+      "winRate": "51.1",
+      "finalCredits": 2,
+      "maxCredits": 846,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 667,
+      "wins": 349,
+      "losses": 318,
+      "winRate": "52.3",
+      "finalCredits": 4,
+      "maxCredits": 479,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 5000,
+      "wins": 1635,
+      "losses": 3365,
+      "winRate": "32.7",
+      "finalCredits": 8931,
+      "maxCredits": 15295,
+      "avgClicks": "2.5",
+      "avgDiamonds": "0.3",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": false
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 420,
+      "wins": 236,
+      "losses": 184,
+      "winRate": "56.2",
+      "finalCredits": 8,
+      "maxCredits": 859,
+      "avgClicks": "3.1",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 330,
+      "wins": 181,
+      "losses": 149,
+      "winRate": "54.8",
+      "finalCredits": 4,
+      "maxCredits": 1202,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1333,
+      "wins": 750,
+      "losses": 583,
+      "winRate": "56.3",
+      "finalCredits": 4,
+      "maxCredits": 910,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 279,
+      "wins": 135,
+      "losses": 144,
+      "winRate": "48.4",
+      "finalCredits": 1,
+      "maxCredits": 2474,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 404,
+      "wins": 208,
+      "losses": 196,
+      "winRate": "51.5",
+      "finalCredits": 5,
+      "maxCredits": 956,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 175,
+      "wins": 96,
+      "losses": 79,
+      "winRate": "54.9",
+      "finalCredits": 2,
+      "maxCredits": 477,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 104,
+      "wins": 56,
+      "losses": 48,
+      "winRate": "53.8",
+      "finalCredits": 5,
+      "maxCredits": 405,
+      "avgClicks": "3.0",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 906,
+      "wins": 486,
+      "losses": 420,
+      "winRate": "53.6",
+      "finalCredits": 0,
+      "maxCredits": 600,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 252,
+      "wins": 137,
+      "losses": 115,
+      "winRate": "54.4",
+      "finalCredits": 1,
+      "maxCredits": 501,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 388,
+      "wins": 197,
+      "losses": 191,
+      "winRate": "50.8",
+      "finalCredits": 9,
+      "maxCredits": 1438,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 830,
+      "wins": 419,
+      "losses": 411,
+      "winRate": "50.5",
+      "finalCredits": 0,
+      "maxCredits": 702,
+      "avgClicks": "3.0",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 542,
+      "wins": 301,
+      "losses": 241,
+      "winRate": "55.5",
+      "finalCredits": 3,
+      "maxCredits": 553,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 3916,
+      "wins": 1117,
+      "losses": 2799,
+      "winRate": "28.5",
+      "finalCredits": 6,
+      "maxCredits": 14014,
+      "avgClicks": "2.5",
+      "avgDiamonds": "0.3",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 178,
+      "wins": 92,
+      "losses": 86,
+      "winRate": "51.7",
+      "finalCredits": 3,
+      "maxCredits": 478,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 446,
+      "wins": 254,
+      "losses": 192,
+      "winRate": "57.0",
+      "finalCredits": 5,
+      "maxCredits": 430,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 237,
+      "wins": 136,
+      "losses": 101,
+      "winRate": "57.4",
+      "finalCredits": 6,
+      "maxCredits": 891,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 120,
+      "wins": 64,
+      "losses": 56,
+      "winRate": "53.3",
+      "finalCredits": 2,
+      "maxCredits": 427,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 235,
+      "wins": 119,
+      "losses": 116,
+      "winRate": "50.6",
+      "finalCredits": 3,
+      "maxCredits": 578,
+      "avgClicks": "3.0",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 208,
+      "wins": 106,
+      "losses": 102,
+      "winRate": "51.0",
+      "finalCredits": 3,
+      "maxCredits": 1439,
+      "avgClicks": "2.5",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1014,
+      "wins": 535,
+      "losses": 479,
+      "winRate": "52.8",
+      "finalCredits": 3,
+      "maxCredits": 1238,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 5000,
+      "wins": 1453,
+      "losses": 3547,
+      "winRate": "29.1",
+      "finalCredits": 6760,
+      "maxCredits": 14044,
+      "avgClicks": "2.5",
+      "avgDiamonds": "0.3",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": false
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 553,
+      "wins": 309,
+      "losses": 244,
+      "winRate": "55.9",
+      "finalCredits": 2,
+      "maxCredits": 1975,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 667,
+      "wins": 358,
+      "losses": 309,
+      "winRate": "53.7",
+      "finalCredits": 8,
+      "maxCredits": 972,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 2958,
+      "wins": 1172,
+      "losses": 1786,
+      "winRate": "39.6",
+      "finalCredits": 1,
+      "maxCredits": 6944,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 479,
+      "wins": 206,
+      "losses": 273,
+      "winRate": "43.0",
+      "finalCredits": 3,
+      "maxCredits": 2602,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 201,
+      "wins": 107,
+      "losses": 94,
+      "winRate": "53.2",
+      "finalCredits": 0,
+      "maxCredits": 1089,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 381,
+      "wins": 176,
+      "losses": 205,
+      "winRate": "46.2",
+      "finalCredits": 7,
+      "maxCredits": 2724,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 771,
+      "wins": 386,
+      "losses": 385,
+      "winRate": "50.1",
+      "finalCredits": 6,
+      "maxCredits": 1122,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 846,
+      "wins": 421,
+      "losses": 425,
+      "winRate": "49.8",
+      "finalCredits": 3,
+      "maxCredits": 1049,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 771,
+      "wins": 430,
+      "losses": 341,
+      "winRate": "55.8",
+      "finalCredits": 5,
+      "maxCredits": 530,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 318,
+      "wins": 179,
+      "losses": 139,
+      "winRate": "56.3",
+      "finalCredits": 4,
+      "maxCredits": 479,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 501,
+      "wins": 253,
+      "losses": 248,
+      "winRate": "50.5",
+      "finalCredits": 5,
+      "maxCredits": 605,
+      "avgClicks": "3.0",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1202,
+      "wins": 628,
+      "losses": 574,
+      "winRate": "52.2",
+      "finalCredits": 5,
+      "maxCredits": 2148,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 228,
+      "wins": 126,
+      "losses": 102,
+      "winRate": "55.3",
+      "finalCredits": 0,
+      "maxCredits": 425,
+      "avgClicks": "3.0",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 677,
+      "wins": 376,
+      "losses": 301,
+      "winRate": "55.5",
+      "finalCredits": 7,
+      "maxCredits": 793,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 548,
+      "wins": 300,
+      "losses": 248,
+      "winRate": "54.7",
+      "finalCredits": 8,
+      "maxCredits": 1236,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 199,
+      "wins": 108,
+      "losses": 91,
+      "winRate": "54.3",
+      "finalCredits": 5,
+      "maxCredits": 480,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1550,
+      "wins": 679,
+      "losses": 871,
+      "winRate": "43.8",
+      "finalCredits": 1,
+      "maxCredits": 5316,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1855,
+      "wins": 996,
+      "losses": 859,
+      "winRate": "53.7",
+      "finalCredits": 1,
+      "maxCredits": 911,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1000,
+      "wins": 573,
+      "losses": 427,
+      "winRate": "57.3",
+      "finalCredits": 2,
+      "maxCredits": 502,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 2158,
+      "wins": 1252,
+      "losses": 906,
+      "winRate": "58.0",
+      "finalCredits": 4,
+      "maxCredits": 382,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1152,
+      "wins": 649,
+      "losses": 503,
+      "winRate": "56.3",
+      "finalCredits": 6,
+      "maxCredits": 1110,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 266,
+      "wins": 144,
+      "losses": 122,
+      "winRate": "54.1",
+      "finalCredits": 1,
+      "maxCredits": 626,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1000,
+      "wins": 543,
+      "losses": 457,
+      "winRate": "54.3",
+      "finalCredits": 2,
+      "maxCredits": 677,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 718,
+      "wins": 368,
+      "losses": 350,
+      "winRate": "51.3",
+      "finalCredits": 4,
+      "maxCredits": 1162,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 122,
+      "wins": 64,
+      "losses": 58,
+      "winRate": "52.5",
+      "finalCredits": 3,
+      "maxCredits": 403,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 320,
+      "wins": 168,
+      "losses": 152,
+      "winRate": "52.5",
+      "finalCredits": 9,
+      "maxCredits": 826,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 277,
+      "wins": 146,
+      "losses": 131,
+      "winRate": "52.7",
+      "finalCredits": 0,
+      "maxCredits": 450,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 962,
+      "wins": 457,
+      "losses": 505,
+      "winRate": "47.5",
+      "finalCredits": 3,
+      "maxCredits": 1884,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1975,
+      "wins": 955,
+      "losses": 1020,
+      "winRate": "48.4",
+      "finalCredits": 5,
+      "maxCredits": 4466,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 172,
+      "wins": 89,
+      "losses": 83,
+      "winRate": "51.7",
+      "finalCredits": 3,
+      "maxCredits": 428,
+      "avgClicks": "2.6",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 571,
+      "wins": 268,
+      "losses": 303,
+      "winRate": "46.9",
+      "finalCredits": 9,
+      "maxCredits": 1101,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 101,
+      "wins": 51,
+      "losses": 50,
+      "winRate": "50.5",
+      "finalCredits": 1,
+      "maxCredits": 501,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 237,
+      "wins": 136,
+      "losses": 101,
+      "winRate": "57.4",
+      "finalCredits": 0,
+      "maxCredits": 705,
+      "avgClicks": "3.0",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 254,
+      "wins": 136,
+      "losses": 118,
+      "winRate": "53.5",
+      "finalCredits": 0,
+      "maxCredits": 525,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 474,
+      "wins": 223,
+      "losses": 251,
+      "winRate": "47.0",
+      "finalCredits": 8,
+      "maxCredits": 2824,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 398,
+      "wins": 185,
+      "losses": 213,
+      "winRate": "46.5",
+      "finalCredits": 0,
+      "maxCredits": 1068,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 319,
+      "wins": 174,
+      "losses": 145,
+      "winRate": "54.5",
+      "finalCredits": 2,
+      "maxCredits": 602,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 92,
+      "wins": 47,
+      "losses": 45,
+      "winRate": "51.1",
+      "finalCredits": 5,
+      "maxCredits": 430,
+      "avgClicks": "3.3",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1960,
+      "wins": 780,
+      "losses": 1180,
+      "winRate": "39.8",
+      "finalCredits": 0,
+      "maxCredits": 4150,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1354,
+      "wins": 736,
+      "losses": 618,
+      "winRate": "54.4",
+      "finalCredits": 1,
+      "maxCredits": 601,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 855,
+      "wins": 379,
+      "losses": 476,
+      "winRate": "44.3",
+      "finalCredits": 5,
+      "maxCredits": 2147,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 768,
+      "wins": 426,
+      "losses": 342,
+      "winRate": "55.5",
+      "finalCredits": 0,
+      "maxCredits": 625,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 363,
+      "wins": 209,
+      "losses": 154,
+      "winRate": "57.6",
+      "finalCredits": 7,
+      "maxCredits": 700,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 115,
+      "wins": 50,
+      "losses": 65,
+      "winRate": "43.5",
+      "finalCredits": 0,
+      "maxCredits": 320,
+      "avgClicks": "2.6",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 313,
+      "wins": 171,
+      "losses": 142,
+      "winRate": "54.6",
+      "finalCredits": 6,
+      "maxCredits": 963,
+      "avgClicks": "3.0",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 286,
+      "wins": 157,
+      "losses": 129,
+      "winRate": "54.9",
+      "finalCredits": 1,
+      "maxCredits": 601,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 224,
+      "wins": 113,
+      "losses": 111,
+      "winRate": "50.4",
+      "finalCredits": 5,
+      "maxCredits": 605,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 616,
+      "wins": 355,
+      "losses": 261,
+      "winRate": "57.6",
+      "finalCredits": 1,
+      "maxCredits": 401,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 282,
+      "wins": 145,
+      "losses": 137,
+      "winRate": "51.4",
+      "finalCredits": 4,
+      "maxCredits": 1773,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 768,
+      "wins": 336,
+      "losses": 432,
+      "winRate": "43.8",
+      "finalCredits": 8,
+      "maxCredits": 2769,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 872,
+      "wins": 479,
+      "losses": 393,
+      "winRate": "54.9",
+      "finalCredits": 3,
+      "maxCredits": 901,
+      "avgClicks": "3.0",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 600,
+      "wins": 337,
+      "losses": 263,
+      "winRate": "56.2",
+      "finalCredits": 7,
+      "maxCredits": 1206,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 769,
+      "wins": 438,
+      "losses": 331,
+      "winRate": "57.0",
+      "finalCredits": 5,
+      "maxCredits": 505,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 245,
+      "wins": 132,
+      "losses": 113,
+      "winRate": "53.9",
+      "finalCredits": 7,
+      "maxCredits": 704,
+      "avgClicks": "3.1",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 699,
+      "wins": 389,
+      "losses": 310,
+      "winRate": "55.7",
+      "finalCredits": 1,
+      "maxCredits": 526,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 325,
+      "wins": 142,
+      "losses": 183,
+      "winRate": "43.7",
+      "finalCredits": 4,
+      "maxCredits": 2212,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 366,
+      "wins": 205,
+      "losses": 161,
+      "winRate": "56.0",
+      "finalCredits": 2,
+      "maxCredits": 452,
+      "avgClicks": "3.1",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 611,
+      "wins": 317,
+      "losses": 294,
+      "winRate": "51.9",
+      "finalCredits": 9,
+      "maxCredits": 1110,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 510,
+      "wins": 250,
+      "losses": 260,
+      "winRate": "49.0",
+      "finalCredits": 1,
+      "maxCredits": 1112,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 463,
+      "wins": 265,
+      "losses": 198,
+      "winRate": "57.2",
+      "finalCredits": 4,
+      "maxCredits": 504,
+      "avgClicks": "3.0",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1319,
+      "wins": 758,
+      "losses": 561,
+      "winRate": "57.5",
+      "finalCredits": 0,
+      "maxCredits": 706,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 452,
+      "wins": 221,
+      "losses": 231,
+      "winRate": "48.9",
+      "finalCredits": 2,
+      "maxCredits": 2053,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 670,
+      "wins": 351,
+      "losses": 319,
+      "winRate": "52.4",
+      "finalCredits": 3,
+      "maxCredits": 1655,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1095,
+      "wins": 623,
+      "losses": 472,
+      "winRate": "56.9",
+      "finalCredits": 9,
+      "maxCredits": 702,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1232,
+      "wins": 669,
+      "losses": 563,
+      "winRate": "54.3",
+      "finalCredits": 8,
+      "maxCredits": 1145,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 973,
+      "wins": 509,
+      "losses": 464,
+      "winRate": "52.3",
+      "finalCredits": 6,
+      "maxCredits": 681,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 2078,
+      "wins": 754,
+      "losses": 1324,
+      "winRate": "36.3",
+      "finalCredits": 1,
+      "maxCredits": 5219,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 531,
+      "wins": 260,
+      "losses": 271,
+      "winRate": "49.0",
+      "finalCredits": 4,
+      "maxCredits": 1707,
+      "avgClicks": "3.0",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 670,
+      "wins": 218,
+      "losses": 452,
+      "winRate": "32.5",
+      "finalCredits": 1,
+      "maxCredits": 5598,
+      "avgClicks": "2.4",
+      "avgDiamonds": "0.3",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 281,
+      "wins": 157,
+      "losses": 124,
+      "winRate": "55.9",
+      "finalCredits": 0,
+      "maxCredits": 425,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 5000,
+      "wins": 1613,
+      "losses": 3387,
+      "winRate": "32.3",
+      "finalCredits": 7679,
+      "maxCredits": 12887,
+      "avgClicks": "2.6",
+      "avgDiamonds": "0.3",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": false
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 514,
+      "wins": 267,
+      "losses": 247,
+      "winRate": "51.9",
+      "finalCredits": 2,
+      "maxCredits": 720,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 466,
+      "wins": 266,
+      "losses": 200,
+      "winRate": "57.1",
+      "finalCredits": 0,
+      "maxCredits": 425,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 750,
+      "wins": 426,
+      "losses": 324,
+      "winRate": "56.8",
+      "finalCredits": 0,
+      "maxCredits": 575,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 2080,
+      "wins": 1201,
+      "losses": 879,
+      "winRate": "57.7",
+      "finalCredits": 4,
+      "maxCredits": 504,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 318,
+      "wins": 169,
+      "losses": 149,
+      "winRate": "53.1",
+      "finalCredits": 5,
+      "maxCredits": 505,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 3720,
+      "wins": 1062,
+      "losses": 2658,
+      "winRate": "28.5",
+      "finalCredits": 3,
+      "maxCredits": 8122,
+      "avgClicks": "2.6",
+      "avgDiamonds": "0.3",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 217,
+      "wins": 110,
+      "losses": 107,
+      "winRate": "50.7",
+      "finalCredits": 0,
+      "maxCredits": 318,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 777,
+      "wins": 397,
+      "losses": 380,
+      "winRate": "51.1",
+      "finalCredits": 3,
+      "maxCredits": 988,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1160,
+      "wins": 661,
+      "losses": 499,
+      "winRate": "57.0",
+      "finalCredits": 2,
+      "maxCredits": 1212,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 558,
+      "wins": 311,
+      "losses": 247,
+      "winRate": "55.7",
+      "finalCredits": 7,
+      "maxCredits": 312,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 252,
+      "wins": 131,
+      "losses": 121,
+      "winRate": "52.0",
+      "finalCredits": 7,
+      "maxCredits": 311,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 327,
+      "wins": 183,
+      "losses": 144,
+      "winRate": "56.0",
+      "finalCredits": 7,
+      "maxCredits": 788,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 281,
+      "wins": 148,
+      "losses": 133,
+      "winRate": "52.7",
+      "finalCredits": 0,
+      "maxCredits": 525,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 445,
+      "wins": 236,
+      "losses": 209,
+      "winRate": "53.0",
+      "finalCredits": 6,
+      "maxCredits": 631,
+      "avgClicks": "3.1",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 542,
+      "wins": 304,
+      "losses": 238,
+      "winRate": "56.1",
+      "finalCredits": 0,
+      "maxCredits": 475,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 554,
+      "wins": 283,
+      "losses": 271,
+      "winRate": "51.1",
+      "finalCredits": 3,
+      "maxCredits": 1724,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 227,
+      "wins": 116,
+      "losses": 111,
+      "winRate": "51.1",
+      "finalCredits": 4,
+      "maxCredits": 953,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 742,
+      "wins": 419,
+      "losses": 323,
+      "winRate": "56.5",
+      "finalCredits": 3,
+      "maxCredits": 354,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 235,
+      "wins": 113,
+      "losses": 122,
+      "winRate": "48.1",
+      "finalCredits": 2,
+      "maxCredits": 1198,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1928,
+      "wins": 643,
+      "losses": 1285,
+      "winRate": "33.4",
+      "finalCredits": 2,
+      "maxCredits": 8575,
+      "avgClicks": "2.6",
+      "avgDiamonds": "0.3",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 649,
+      "wins": 347,
+      "losses": 302,
+      "winRate": "53.5",
+      "finalCredits": 6,
+      "maxCredits": 1418,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 919,
+      "wins": 523,
+      "losses": 396,
+      "winRate": "56.9",
+      "finalCredits": 1,
+      "maxCredits": 363,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 281,
+      "wins": 155,
+      "losses": 126,
+      "winRate": "55.2",
+      "finalCredits": 2,
+      "maxCredits": 627,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1014,
+      "wins": 568,
+      "losses": 446,
+      "winRate": "56.0",
+      "finalCredits": 8,
+      "maxCredits": 1032,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 504,
+      "wins": 288,
+      "losses": 216,
+      "winRate": "57.1",
+      "finalCredits": 4,
+      "maxCredits": 703,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 124,
+      "wins": 64,
+      "losses": 60,
+      "winRate": "51.6",
+      "finalCredits": 1,
+      "maxCredits": 401,
+      "avgClicks": "3.0",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 210,
+      "wins": 108,
+      "losses": 102,
+      "winRate": "51.4",
+      "finalCredits": 0,
+      "maxCredits": 425,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 495,
+      "wins": 257,
+      "losses": 238,
+      "winRate": "51.9",
+      "finalCredits": 4,
+      "maxCredits": 554,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1033,
+      "wins": 592,
+      "losses": 441,
+      "winRate": "57.3",
+      "finalCredits": 1,
+      "maxCredits": 551,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 172,
+      "wins": 87,
+      "losses": 85,
+      "winRate": "50.6",
+      "finalCredits": 5,
+      "maxCredits": 430,
+      "avgClicks": "3.1",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 710,
+      "wins": 368,
+      "losses": 342,
+      "winRate": "51.8",
+      "finalCredits": 2,
+      "maxCredits": 627,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1579,
+      "wins": 869,
+      "losses": 710,
+      "winRate": "55.0",
+      "finalCredits": 6,
+      "maxCredits": 1614,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 653,
+      "wins": 284,
+      "losses": 369,
+      "winRate": "43.5",
+      "finalCredits": 9,
+      "maxCredits": 3846,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 194,
+      "wins": 103,
+      "losses": 91,
+      "winRate": "53.1",
+      "finalCredits": 6,
+      "maxCredits": 481,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 859,
+      "wins": 486,
+      "losses": 373,
+      "winRate": "56.6",
+      "finalCredits": 8,
+      "maxCredits": 1291,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 440,
+      "wins": 173,
+      "losses": 267,
+      "winRate": "39.3",
+      "finalCredits": 4,
+      "maxCredits": 4225,
+      "avgClicks": "2.5",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 269,
+      "wins": 148,
+      "losses": 121,
+      "winRate": "55.0",
+      "finalCredits": 0,
+      "maxCredits": 425,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 723,
+      "wins": 331,
+      "losses": 392,
+      "winRate": "45.8",
+      "finalCredits": 3,
+      "maxCredits": 4154,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 283,
+      "wins": 145,
+      "losses": 138,
+      "winRate": "51.2",
+      "finalCredits": 4,
+      "maxCredits": 1959,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 85,
+      "wins": 44,
+      "losses": 41,
+      "winRate": "51.8",
+      "finalCredits": 6,
+      "maxCredits": 406,
+      "avgClicks": "3.0",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 328,
+      "wins": 172,
+      "losses": 156,
+      "winRate": "52.4",
+      "finalCredits": 4,
+      "maxCredits": 554,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 383,
+      "wins": 208,
+      "losses": 175,
+      "winRate": "54.3",
+      "finalCredits": 6,
+      "maxCredits": 333,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 705,
+      "wins": 390,
+      "losses": 315,
+      "winRate": "55.3",
+      "finalCredits": 0,
+      "maxCredits": 525,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 559,
+      "wins": 290,
+      "losses": 269,
+      "winRate": "51.9",
+      "finalCredits": 0,
+      "maxCredits": 525,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 890,
+      "wins": 506,
+      "losses": 384,
+      "winRate": "56.9",
+      "finalCredits": 2,
+      "maxCredits": 307,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 723,
+      "wins": 415,
+      "losses": 308,
+      "winRate": "57.4",
+      "finalCredits": 5,
+      "maxCredits": 455,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 5000,
+      "wins": 1806,
+      "losses": 3194,
+      "winRate": "36.1",
+      "finalCredits": 28671,
+      "maxCredits": 29703,
+      "avgClicks": "2.6",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": false
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1281,
+      "wins": 449,
+      "losses": 832,
+      "winRate": "35.1",
+      "finalCredits": 8,
+      "maxCredits": 4381,
+      "avgClicks": "2.6",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 914,
+      "wins": 438,
+      "losses": 476,
+      "winRate": "47.9",
+      "finalCredits": 3,
+      "maxCredits": 2637,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 241,
+      "wins": 127,
+      "losses": 114,
+      "winRate": "52.7",
+      "finalCredits": 4,
+      "maxCredits": 454,
+      "avgClicks": "3.1",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 866,
+      "wins": 502,
+      "losses": 364,
+      "winRate": "58.0",
+      "finalCredits": 6,
+      "maxCredits": 481,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 287,
+      "wins": 160,
+      "losses": 127,
+      "winRate": "55.7",
+      "finalCredits": 6,
+      "maxCredits": 406,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 257,
+      "wins": 138,
+      "losses": 119,
+      "winRate": "53.7",
+      "finalCredits": 0,
+      "maxCredits": 703,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1654,
+      "wins": 946,
+      "losses": 708,
+      "winRate": "57.2",
+      "finalCredits": 6,
+      "maxCredits": 774,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 804,
+      "wins": 253,
+      "losses": 551,
+      "winRate": "31.5",
+      "finalCredits": 9,
+      "maxCredits": 7358,
+      "avgClicks": "2.3",
+      "avgDiamonds": "0.3",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 5000,
+      "wins": 1457,
+      "losses": 3543,
+      "winRate": "29.1",
+      "finalCredits": 17809,
+      "maxCredits": 30661,
+      "avgClicks": "2.6",
+      "avgDiamonds": "0.3",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": false
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 5000,
+      "wins": 1540,
+      "losses": 3460,
+      "winRate": "30.8",
+      "finalCredits": 10912,
+      "maxCredits": 18764,
+      "avgClicks": "2.6",
+      "avgDiamonds": "0.3",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": false
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1216,
+      "wins": 666,
+      "losses": 550,
+      "winRate": "54.8",
+      "finalCredits": 9,
+      "maxCredits": 1252,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 363,
+      "wins": 205,
+      "losses": 158,
+      "winRate": "56.5",
+      "finalCredits": 5,
+      "maxCredits": 430,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 204,
+      "wins": 110,
+      "losses": 94,
+      "winRate": "53.9",
+      "finalCredits": 8,
+      "maxCredits": 881,
+      "avgClicks": "3.0",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 211,
+      "wins": 112,
+      "losses": 99,
+      "winRate": "53.1",
+      "finalCredits": 1,
+      "maxCredits": 526,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 725,
+      "wins": 370,
+      "losses": 355,
+      "winRate": "51.0",
+      "finalCredits": 6,
+      "maxCredits": 2619,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 353,
+      "wins": 190,
+      "losses": 163,
+      "winRate": "53.8",
+      "finalCredits": 0,
+      "maxCredits": 378,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 428,
+      "wins": 230,
+      "losses": 198,
+      "winRate": "53.7",
+      "finalCredits": 3,
+      "maxCredits": 998,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1386,
+      "wins": 804,
+      "losses": 582,
+      "winRate": "58.0",
+      "finalCredits": 3,
+      "maxCredits": 478,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 864,
+      "wins": 453,
+      "losses": 411,
+      "winRate": "52.4",
+      "finalCredits": 7,
+      "maxCredits": 968,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 427,
+      "wins": 227,
+      "losses": 200,
+      "winRate": "53.2",
+      "finalCredits": 3,
+      "maxCredits": 503,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 360,
+      "wins": 184,
+      "losses": 176,
+      "winRate": "51.1",
+      "finalCredits": 0,
+      "maxCredits": 716,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 657,
+      "wins": 281,
+      "losses": 376,
+      "winRate": "42.8",
+      "finalCredits": 3,
+      "maxCredits": 4446,
+      "avgClicks": "2.4",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 657,
+      "wins": 347,
+      "losses": 310,
+      "winRate": "52.8",
+      "finalCredits": 2,
+      "maxCredits": 861,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 569,
+      "wins": 314,
+      "losses": 255,
+      "winRate": "55.2",
+      "finalCredits": 1,
+      "maxCredits": 1018,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 718,
+      "wins": 405,
+      "losses": 313,
+      "winRate": "56.4",
+      "finalCredits": 5,
+      "maxCredits": 312,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 462,
+      "wins": 225,
+      "losses": 237,
+      "winRate": "48.7",
+      "finalCredits": 6,
+      "maxCredits": 3368,
+      "avgClicks": "2.6",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 469,
+      "wins": 237,
+      "losses": 232,
+      "winRate": "50.5",
+      "finalCredits": 2,
+      "maxCredits": 932,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 557,
+      "wins": 307,
+      "losses": 250,
+      "winRate": "55.1",
+      "finalCredits": 0,
+      "maxCredits": 450,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 300,
+      "wins": 171,
+      "losses": 129,
+      "winRate": "57.0",
+      "finalCredits": 6,
+      "maxCredits": 406,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1572,
+      "wins": 912,
+      "losses": 660,
+      "winRate": "58.0",
+      "finalCredits": 0,
+      "maxCredits": 450,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1003,
+      "wins": 507,
+      "losses": 496,
+      "winRate": "50.5",
+      "finalCredits": 3,
+      "maxCredits": 1003,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 779,
+      "wins": 431,
+      "losses": 348,
+      "winRate": "55.3",
+      "finalCredits": 2,
+      "maxCredits": 552,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 383,
+      "wins": 185,
+      "losses": 198,
+      "winRate": "48.3",
+      "finalCredits": 9,
+      "maxCredits": 1172,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 267,
+      "wins": 151,
+      "losses": 116,
+      "winRate": "56.6",
+      "finalCredits": 3,
+      "maxCredits": 700,
+      "avgClicks": "3.1",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 328,
+      "wins": 169,
+      "losses": 159,
+      "winRate": "51.5",
+      "finalCredits": 1,
+      "maxCredits": 601,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 602,
+      "wins": 337,
+      "losses": 265,
+      "winRate": "56.0",
+      "finalCredits": 9,
+      "maxCredits": 306,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 163,
+      "wins": 89,
+      "losses": 74,
+      "winRate": "54.6",
+      "finalCredits": 3,
+      "maxCredits": 453,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 313,
+      "wins": 167,
+      "losses": 146,
+      "winRate": "53.4",
+      "finalCredits": 9,
+      "maxCredits": 335,
+      "avgClicks": "3.1",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 471,
+      "wins": 247,
+      "losses": 224,
+      "winRate": "52.4",
+      "finalCredits": 7,
+      "maxCredits": 987,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 792,
+      "wins": 414,
+      "losses": 378,
+      "winRate": "52.3",
+      "finalCredits": 0,
+      "maxCredits": 625,
+      "avgClicks": "3.0",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 264,
+      "wins": 135,
+      "losses": 129,
+      "winRate": "51.1",
+      "finalCredits": 3,
+      "maxCredits": 553,
+      "avgClicks": "3.0",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1220,
+      "wins": 704,
+      "losses": 516,
+      "winRate": "57.7",
+      "finalCredits": 7,
+      "maxCredits": 958,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 5000,
+      "wins": 1518,
+      "losses": 3482,
+      "winRate": "30.4",
+      "finalCredits": 19681,
+      "maxCredits": 20125,
+      "avgClicks": "2.5",
+      "avgDiamonds": "0.3",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": false
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 794,
+      "wins": 410,
+      "losses": 384,
+      "winRate": "51.6",
+      "finalCredits": 2,
+      "maxCredits": 781,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 468,
+      "wins": 258,
+      "losses": 210,
+      "winRate": "55.1",
+      "finalCredits": 6,
+      "maxCredits": 369,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 513,
+      "wins": 285,
+      "losses": 228,
+      "winRate": "55.6",
+      "finalCredits": 0,
+      "maxCredits": 675,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 892,
+      "wins": 462,
+      "losses": 430,
+      "winRate": "51.8",
+      "finalCredits": 7,
+      "maxCredits": 978,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 893,
+      "wins": 486,
+      "losses": 407,
+      "winRate": "54.4",
+      "finalCredits": 4,
+      "maxCredits": 1103,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 266,
+      "wins": 139,
+      "losses": 127,
+      "winRate": "52.3",
+      "finalCredits": 3,
+      "maxCredits": 314,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 336,
+      "wins": 161,
+      "losses": 175,
+      "winRate": "47.9",
+      "finalCredits": 5,
+      "maxCredits": 1142,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1267,
+      "wins": 414,
+      "losses": 853,
+      "winRate": "32.7",
+      "finalCredits": 1,
+      "maxCredits": 8086,
+      "avgClicks": "2.6",
+      "avgDiamonds": "0.3",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 714,
+      "wins": 368,
+      "losses": 346,
+      "winRate": "51.5",
+      "finalCredits": 1,
+      "maxCredits": 601,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 879,
+      "wins": 329,
+      "losses": 550,
+      "winRate": "37.4",
+      "finalCredits": 4,
+      "maxCredits": 7771,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 762,
+      "wins": 346,
+      "losses": 416,
+      "winRate": "45.4",
+      "finalCredits": 2,
+      "maxCredits": 2181,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 501,
+      "wins": 239,
+      "losses": 262,
+      "winRate": "47.7",
+      "finalCredits": 7,
+      "maxCredits": 1219,
+      "avgClicks": "3.0",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 698,
+      "wins": 382,
+      "losses": 316,
+      "winRate": "54.7",
+      "finalCredits": 0,
+      "maxCredits": 650,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 293,
+      "wins": 132,
+      "losses": 161,
+      "winRate": "45.1",
+      "finalCredits": 8,
+      "maxCredits": 1689,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1041,
+      "wins": 558,
+      "losses": 483,
+      "winRate": "53.6",
+      "finalCredits": 8,
+      "maxCredits": 1748,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 226,
+      "wins": 114,
+      "losses": 112,
+      "winRate": "50.4",
+      "finalCredits": 5,
+      "maxCredits": 580,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 412,
+      "wins": 217,
+      "losses": 195,
+      "winRate": "52.7",
+      "finalCredits": 4,
+      "maxCredits": 479,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 305,
+      "wins": 151,
+      "losses": 154,
+      "winRate": "49.5",
+      "finalCredits": 1,
+      "maxCredits": 914,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 439,
+      "wins": 236,
+      "losses": 203,
+      "winRate": "53.8",
+      "finalCredits": 7,
+      "maxCredits": 1023,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 769,
+      "wins": 281,
+      "losses": 488,
+      "winRate": "36.5",
+      "finalCredits": 3,
+      "maxCredits": 4316,
+      "avgClicks": "2.6",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 931,
+      "wins": 529,
+      "losses": 402,
+      "winRate": "56.8",
+      "finalCredits": 4,
+      "maxCredits": 604,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 533,
+      "wins": 295,
+      "losses": 238,
+      "winRate": "55.3",
+      "finalCredits": 0,
+      "maxCredits": 475,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 719,
+      "wins": 367,
+      "losses": 352,
+      "winRate": "51.0",
+      "finalCredits": 6,
+      "maxCredits": 506,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 896,
+      "wins": 333,
+      "losses": 563,
+      "winRate": "37.2",
+      "finalCredits": 9,
+      "maxCredits": 4547,
+      "avgClicks": "2.6",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 2831,
+      "wins": 920,
+      "losses": 1911,
+      "winRate": "32.5",
+      "finalCredits": 4,
+      "maxCredits": 9997,
+      "avgClicks": "2.6",
+      "avgDiamonds": "0.3",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1217,
+      "wins": 675,
+      "losses": 542,
+      "winRate": "55.5",
+      "finalCredits": 2,
+      "maxCredits": 1084,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 462,
+      "wins": 237,
+      "losses": 225,
+      "winRate": "51.3",
+      "finalCredits": 1,
+      "maxCredits": 1264,
+      "avgClicks": "3.1",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 364,
+      "wins": 197,
+      "losses": 167,
+      "winRate": "54.1",
+      "finalCredits": 9,
+      "maxCredits": 346,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 531,
+      "wins": 248,
+      "losses": 283,
+      "winRate": "46.7",
+      "finalCredits": 7,
+      "maxCredits": 2492,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1361,
+      "wins": 751,
+      "losses": 610,
+      "winRate": "55.2",
+      "finalCredits": 4,
+      "maxCredits": 929,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1216,
+      "wins": 698,
+      "losses": 518,
+      "winRate": "57.4",
+      "finalCredits": 6,
+      "maxCredits": 343,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 478,
+      "wins": 272,
+      "losses": 206,
+      "winRate": "56.9",
+      "finalCredits": 6,
+      "maxCredits": 406,
+      "avgClicks": "3.0",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 404,
+      "wins": 223,
+      "losses": 181,
+      "winRate": "55.2",
+      "finalCredits": 0,
+      "maxCredits": 575,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 390,
+      "wins": 212,
+      "losses": 178,
+      "winRate": "54.4",
+      "finalCredits": 4,
+      "maxCredits": 340,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 575,
+      "wins": 298,
+      "losses": 277,
+      "winRate": "51.8",
+      "finalCredits": 3,
+      "maxCredits": 678,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 243,
+      "wins": 130,
+      "losses": 113,
+      "winRate": "53.5",
+      "finalCredits": 2,
+      "maxCredits": 527,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 346,
+      "wins": 176,
+      "losses": 170,
+      "winRate": "50.9",
+      "finalCredits": 0,
+      "maxCredits": 450,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 669,
+      "wins": 357,
+      "losses": 312,
+      "winRate": "53.4",
+      "finalCredits": 6,
+      "maxCredits": 606,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 278,
+      "wins": 155,
+      "losses": 123,
+      "winRate": "55.8",
+      "finalCredits": 2,
+      "maxCredits": 452,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 552,
+      "wins": 277,
+      "losses": 275,
+      "winRate": "50.2",
+      "finalCredits": 5,
+      "maxCredits": 680,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 218,
+      "wins": 116,
+      "losses": 102,
+      "winRate": "53.2",
+      "finalCredits": 5,
+      "maxCredits": 530,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 744,
+      "wins": 389,
+      "losses": 355,
+      "winRate": "52.3",
+      "finalCredits": 1,
+      "maxCredits": 576,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 733,
+      "wins": 405,
+      "losses": 328,
+      "winRate": "55.3",
+      "finalCredits": 5,
+      "maxCredits": 680,
+      "avgClicks": "3.0",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 682,
+      "wins": 384,
+      "losses": 298,
+      "winRate": "56.3",
+      "finalCredits": 8,
+      "maxCredits": 321,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 229,
+      "wins": 122,
+      "losses": 107,
+      "winRate": "53.3",
+      "finalCredits": 5,
+      "maxCredits": 702,
+      "avgClicks": "3.3",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 460,
+      "wins": 218,
+      "losses": 242,
+      "winRate": "47.4",
+      "finalCredits": 0,
+      "maxCredits": 1076,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 723,
+      "wins": 408,
+      "losses": 315,
+      "winRate": "56.4",
+      "finalCredits": 6,
+      "maxCredits": 374,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 219,
+      "wins": 122,
+      "losses": 97,
+      "winRate": "55.7",
+      "finalCredits": 4,
+      "maxCredits": 773,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 128,
+      "wins": 67,
+      "losses": 61,
+      "winRate": "52.3",
+      "finalCredits": 3,
+      "maxCredits": 503,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1066,
+      "wins": 572,
+      "losses": 494,
+      "winRate": "53.7",
+      "finalCredits": 3,
+      "maxCredits": 678,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 420,
+      "wins": 237,
+      "losses": 183,
+      "winRate": "56.4",
+      "finalCredits": 0,
+      "maxCredits": 475,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 540,
+      "wins": 297,
+      "losses": 243,
+      "winRate": "55.0",
+      "finalCredits": 6,
+      "maxCredits": 606,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 752,
+      "wins": 411,
+      "losses": 341,
+      "winRate": "54.7",
+      "finalCredits": 4,
+      "maxCredits": 2094,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 412,
+      "wins": 228,
+      "losses": 184,
+      "winRate": "55.3",
+      "finalCredits": 2,
+      "maxCredits": 452,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1184,
+      "wins": 679,
+      "losses": 505,
+      "winRate": "57.3",
+      "finalCredits": 3,
+      "maxCredits": 392,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1000,
+      "wins": 572,
+      "losses": 428,
+      "winRate": "57.2",
+      "finalCredits": 0,
+      "maxCredits": 575,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1298,
+      "wins": 551,
+      "losses": 747,
+      "winRate": "42.4",
+      "finalCredits": 3,
+      "maxCredits": 5496,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 484,
+      "wins": 266,
+      "losses": 218,
+      "winRate": "55.0",
+      "finalCredits": 3,
+      "maxCredits": 478,
+      "avgClicks": "3.1",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 749,
+      "wins": 409,
+      "losses": 340,
+      "winRate": "54.6",
+      "finalCredits": 0,
+      "maxCredits": 1501,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 964,
+      "wins": 546,
+      "losses": 418,
+      "winRate": "56.6",
+      "finalCredits": 0,
+      "maxCredits": 703,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1008,
+      "wins": 573,
+      "losses": 435,
+      "winRate": "56.8",
+      "finalCredits": 3,
+      "maxCredits": 503,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1196,
+      "wins": 686,
+      "losses": 510,
+      "winRate": "57.4",
+      "finalCredits": 2,
+      "maxCredits": 371,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 883,
+      "wins": 465,
+      "losses": 418,
+      "winRate": "52.7",
+      "finalCredits": 0,
+      "maxCredits": 986,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 279,
+      "wins": 146,
+      "losses": 133,
+      "winRate": "52.3",
+      "finalCredits": 1,
+      "maxCredits": 576,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 260,
+      "wins": 135,
+      "losses": 125,
+      "winRate": "51.9",
+      "finalCredits": 6,
+      "maxCredits": 1197,
+      "avgClicks": "3.1",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 680,
+      "wins": 351,
+      "losses": 329,
+      "winRate": "51.6",
+      "finalCredits": 1,
+      "maxCredits": 651,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 330,
+      "wins": 177,
+      "losses": 153,
+      "winRate": "53.6",
+      "finalCredits": 9,
+      "maxCredits": 325,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 789,
+      "wins": 436,
+      "losses": 353,
+      "winRate": "55.3",
+      "finalCredits": 9,
+      "maxCredits": 947,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 482,
+      "wins": 262,
+      "losses": 220,
+      "winRate": "54.4",
+      "finalCredits": 0,
+      "maxCredits": 425,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 818,
+      "wins": 464,
+      "losses": 354,
+      "winRate": "56.7",
+      "finalCredits": 8,
+      "maxCredits": 364,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 414,
+      "wins": 238,
+      "losses": 176,
+      "winRate": "57.5",
+      "finalCredits": 2,
+      "maxCredits": 402,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 702,
+      "wins": 396,
+      "losses": 306,
+      "winRate": "56.4",
+      "finalCredits": 2,
+      "maxCredits": 886,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 261,
+      "wins": 136,
+      "losses": 125,
+      "winRate": "52.1",
+      "finalCredits": 2,
+      "maxCredits": 318,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 474,
+      "wins": 208,
+      "losses": 266,
+      "winRate": "43.9",
+      "finalCredits": 3,
+      "maxCredits": 2473,
+      "avgClicks": "2.7",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 631,
+      "wins": 354,
+      "losses": 277,
+      "winRate": "56.1",
+      "finalCredits": 8,
+      "maxCredits": 383,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 245,
+      "wins": 126,
+      "losses": 119,
+      "winRate": "51.4",
+      "finalCredits": 2,
+      "maxCredits": 722,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 354,
+      "wins": 191,
+      "losses": 163,
+      "winRate": "54.0",
+      "finalCredits": 7,
+      "maxCredits": 314,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 531,
+      "wins": 295,
+      "losses": 236,
+      "winRate": "55.6",
+      "finalCredits": 5,
+      "maxCredits": 341,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 1179,
+      "wins": 676,
+      "losses": 503,
+      "winRate": "57.3",
+      "finalCredits": 2,
+      "maxCredits": 335,
+      "avgClicks": "2.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "one_diamond",
+      "games": 267,
+      "wins": 137,
+      "losses": 130,
+      "winRate": "51.3",
+      "finalCredits": 1,
+      "maxCredits": 551,
+      "avgClicks": "2.9",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 604,
+      "wins": 174,
+      "losses": 430,
+      "winRate": "28.8",
+      "finalCredits": 2,
+      "maxCredits": 387,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 340,
+      "wins": 103,
+      "losses": 237,
+      "winRate": "30.3",
+      "finalCredits": 2,
+      "maxCredits": 936,
+      "avgClicks": "4.6",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 186,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 234,
+      "wins": 57,
+      "losses": 177,
+      "winRate": "24.4",
+      "finalCredits": 5,
+      "maxCredits": 582,
+      "avgClicks": "4.3",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 420,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 80,
+      "wins": 21,
+      "losses": 59,
+      "winRate": "26.3",
+      "finalCredits": 1,
+      "maxCredits": 521,
+      "avgClicks": "5.0",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 98,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 103,
+      "wins": 28,
+      "losses": 75,
+      "winRate": "27.2",
+      "finalCredits": 3,
+      "maxCredits": 456,
+      "avgClicks": "4.7",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 112,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 94,
+      "wins": 25,
+      "losses": 69,
+      "winRate": "26.6",
+      "finalCredits": 2,
+      "maxCredits": 453,
+      "avgClicks": "4.3",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 112,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 269,
+      "wins": 76,
+      "losses": 193,
+      "winRate": "28.3",
+      "finalCredits": 9,
+      "maxCredits": 480,
+      "avgClicks": "4.3",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 154,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 257,
+      "wins": 69,
+      "losses": 188,
+      "winRate": "26.8",
+      "finalCredits": 7,
+      "maxCredits": 352,
+      "avgClicks": "4.1",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 193,
+      "wins": 53,
+      "losses": 140,
+      "winRate": "27.5",
+      "finalCredits": 1,
+      "maxCredits": 499,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 140,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 224,
+      "wins": 59,
+      "losses": 165,
+      "winRate": "26.3",
+      "finalCredits": 7,
+      "maxCredits": 315,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 126,
+      "wins": 38,
+      "losses": 88,
+      "winRate": "30.2",
+      "finalCredits": 6,
+      "maxCredits": 1440,
+      "avgClicks": "4.2",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 775,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 412,
+      "wins": 116,
+      "losses": 296,
+      "winRate": "28.2",
+      "finalCredits": 8,
+      "maxCredits": 339,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 323,
+      "wins": 89,
+      "losses": 234,
+      "winRate": "27.6",
+      "finalCredits": 7,
+      "maxCredits": 300,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 379,
+      "wins": 105,
+      "losses": 274,
+      "winRate": "27.7",
+      "finalCredits": 3,
+      "maxCredits": 537,
+      "avgClicks": "4.2",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 294,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 164,
+      "wins": 43,
+      "losses": 121,
+      "winRate": "26.2",
+      "finalCredits": 1,
+      "maxCredits": 447,
+      "avgClicks": "4.6",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 161,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 128,
+      "wins": 35,
+      "losses": 93,
+      "winRate": "27.3",
+      "finalCredits": 6,
+      "maxCredits": 709,
+      "avgClicks": "4.3",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 257,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 331,
+      "wins": 98,
+      "losses": 233,
+      "winRate": "29.6",
+      "finalCredits": 5,
+      "maxCredits": 405,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 63,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 218,
+      "wins": 57,
+      "losses": 161,
+      "winRate": "26.1",
+      "finalCredits": 1,
+      "maxCredits": 366,
+      "avgClicks": "4.2",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 115,
+      "wins": 27,
+      "losses": 88,
+      "winRate": "23.5",
+      "finalCredits": 8,
+      "maxCredits": 1031,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 685,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 145,
+      "wins": 35,
+      "losses": 110,
+      "winRate": "24.1",
+      "finalCredits": 0,
+      "maxCredits": 572,
+      "avgClicks": "4.6",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 273,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 203,
+      "wins": 56,
+      "losses": 147,
+      "winRate": "27.6",
+      "finalCredits": 4,
+      "maxCredits": 3025,
+      "avgClicks": "4.2",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 1096,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 53,
+      "wins": 13,
+      "losses": 40,
+      "winRate": "24.5",
+      "finalCredits": 0,
+      "maxCredits": 498,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 105,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 416,
+      "wins": 117,
+      "losses": 299,
+      "winRate": "28.1",
+      "finalCredits": 1,
+      "maxCredits": 369,
+      "avgClicks": "4.7",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 76,
+      "wins": 14,
+      "losses": 62,
+      "winRate": "18.4",
+      "finalCredits": 2,
+      "maxCredits": 325,
+      "avgClicks": "4.0",
+      "avgDiamonds": "0.7",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 280,
+      "wins": 76,
+      "losses": 204,
+      "winRate": "27.1",
+      "finalCredits": 8,
+      "maxCredits": 308,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 48,
+      "wins": 12,
+      "losses": 36,
+      "winRate": "25.0",
+      "finalCredits": 6,
+      "maxCredits": 458,
+      "avgClicks": "4.8",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 77,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 211,
+      "wins": 55,
+      "losses": 156,
+      "winRate": "26.1",
+      "finalCredits": 5,
+      "maxCredits": 300,
+      "avgClicks": "4.7",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 432,
+      "wins": 122,
+      "losses": 310,
+      "winRate": "28.2",
+      "finalCredits": 6,
+      "maxCredits": 374,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 222,
+      "wins": 62,
+      "losses": 160,
+      "winRate": "27.9",
+      "finalCredits": 0,
+      "maxCredits": 491,
+      "avgClicks": "4.2",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 147,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 81,
+      "wins": 23,
+      "losses": 58,
+      "winRate": "28.4",
+      "finalCredits": 5,
+      "maxCredits": 1849,
+      "avgClicks": "4.8",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 1010,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 320,
+      "wins": 93,
+      "losses": 227,
+      "winRate": "29.1",
+      "finalCredits": 0,
+      "maxCredits": 753,
+      "avgClicks": "4.7",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 278,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 208,
+      "wins": 54,
+      "losses": 154,
+      "winRate": "26.0",
+      "finalCredits": 2,
+      "maxCredits": 395,
+      "avgClicks": "4.0",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 87,
+      "wins": 26,
+      "losses": 61,
+      "winRate": "29.9",
+      "finalCredits": 4,
+      "maxCredits": 1056,
+      "avgClicks": "4.3",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 316,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 107,
+      "wins": 31,
+      "losses": 76,
+      "winRate": "29.0",
+      "finalCredits": 0,
+      "maxCredits": 882,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 160,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 115,
+      "wins": 26,
+      "losses": 89,
+      "winRate": "22.6",
+      "finalCredits": 8,
+      "maxCredits": 326,
+      "avgClicks": "4.3",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 138,
+      "wins": 33,
+      "losses": 105,
+      "winRate": "23.9",
+      "finalCredits": 9,
+      "maxCredits": 317,
+      "avgClicks": "4.2",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 269,
+      "wins": 70,
+      "losses": 199,
+      "winRate": "26.0",
+      "finalCredits": 8,
+      "maxCredits": 571,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 273,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 76,
+      "wins": 26,
+      "losses": 50,
+      "winRate": "34.2",
+      "finalCredits": 0,
+      "maxCredits": 1393,
+      "avgClicks": "4.1",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 349,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 366,
+      "wins": 102,
+      "losses": 264,
+      "winRate": "27.9",
+      "finalCredits": 6,
+      "maxCredits": 375,
+      "avgClicks": "4.7",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 154,
+      "wins": 41,
+      "losses": 113,
+      "winRate": "26.6",
+      "finalCredits": 3,
+      "maxCredits": 668,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 147,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 309,
+      "wins": 87,
+      "losses": 222,
+      "winRate": "28.2",
+      "finalCredits": 4,
+      "maxCredits": 457,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 161,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 85,
+      "wins": 25,
+      "losses": 60,
+      "winRate": "29.4",
+      "finalCredits": 8,
+      "maxCredits": 412,
+      "avgClicks": "4.2",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 42,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 88,
+      "wins": 22,
+      "losses": 66,
+      "winRate": "25.0",
+      "finalCredits": 6,
+      "maxCredits": 503,
+      "avgClicks": "4.9",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 161,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 301,
+      "wins": 90,
+      "losses": 211,
+      "winRate": "29.9",
+      "finalCredits": 3,
+      "maxCredits": 1288,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 500,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 228,
+      "wins": 65,
+      "losses": 163,
+      "winRate": "28.5",
+      "finalCredits": 4,
+      "maxCredits": 405,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 98,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 66,
+      "wins": 16,
+      "losses": 50,
+      "winRate": "24.2",
+      "finalCredits": 0,
+      "maxCredits": 537,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.7",
+      "totalPenalty": 105,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 242,
+      "wins": 66,
+      "losses": 176,
+      "winRate": "27.3",
+      "finalCredits": 3,
+      "maxCredits": 421,
+      "avgClicks": "4.2",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 147,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 91,
+      "wins": 24,
+      "losses": 67,
+      "winRate": "26.4",
+      "finalCredits": 4,
+      "maxCredits": 583,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 84,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 116,
+      "wins": 31,
+      "losses": 85,
+      "winRate": "26.7",
+      "finalCredits": 2,
+      "maxCredits": 484,
+      "avgClicks": "4.2",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 98,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 85,
+      "wins": 29,
+      "losses": 56,
+      "winRate": "34.1",
+      "finalCredits": 0,
+      "maxCredits": 742,
+      "avgClicks": "5.3",
+      "avgDiamonds": "1.0",
+      "totalPenalty": 210,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 193,
+      "wins": 55,
+      "losses": 138,
+      "winRate": "28.5",
+      "finalCredits": 9,
+      "maxCredits": 427,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 105,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 73,
+      "wins": 21,
+      "losses": 52,
+      "winRate": "28.8",
+      "finalCredits": 1,
+      "maxCredits": 909,
+      "avgClicks": "5.0",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 267,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 147,
+      "wins": 42,
+      "losses": 105,
+      "winRate": "28.6",
+      "finalCredits": 0,
+      "maxCredits": 1365,
+      "avgClicks": "4.2",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 764,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 195,
+      "wins": 55,
+      "losses": 140,
+      "winRate": "28.2",
+      "finalCredits": 8,
+      "maxCredits": 602,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 140,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 155,
+      "wins": 42,
+      "losses": 113,
+      "winRate": "27.1",
+      "finalCredits": 5,
+      "maxCredits": 530,
+      "avgClicks": "4.2",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 161,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 53,
+      "wins": 7,
+      "losses": 46,
+      "winRate": "13.2",
+      "finalCredits": 1,
+      "maxCredits": 300,
+      "avgClicks": "4.8",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 146,
+      "wins": 35,
+      "losses": 111,
+      "winRate": "24.0",
+      "finalCredits": 1,
+      "maxCredits": 766,
+      "avgClicks": "4.2",
+      "avgDiamonds": "0.7",
+      "totalPenalty": 635,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 158,
+      "wins": 45,
+      "losses": 113,
+      "winRate": "28.5",
+      "finalCredits": 4,
+      "maxCredits": 491,
+      "avgClicks": "4.6",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 91,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 119,
+      "wins": 27,
+      "losses": 92,
+      "winRate": "22.7",
+      "finalCredits": 1,
+      "maxCredits": 382,
+      "avgClicks": "4.3",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 69,
+      "wins": 12,
+      "losses": 57,
+      "winRate": "17.4",
+      "finalCredits": 6,
+      "maxCredits": 332,
+      "avgClicks": "4.3",
+      "avgDiamonds": "0.7",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 177,
+      "wins": 51,
+      "losses": 126,
+      "winRate": "28.8",
+      "finalCredits": 1,
+      "maxCredits": 549,
+      "avgClicks": "4.0",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 49,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 175,
+      "wins": 44,
+      "losses": 131,
+      "winRate": "25.1",
+      "finalCredits": 2,
+      "maxCredits": 316,
+      "avgClicks": "4.2",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 338,
+      "wins": 97,
+      "losses": 241,
+      "winRate": "28.7",
+      "finalCredits": 9,
+      "maxCredits": 776,
+      "avgClicks": "4.7",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 508,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 107,
+      "wins": 27,
+      "losses": 80,
+      "winRate": "25.2",
+      "finalCredits": 1,
+      "maxCredits": 645,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.7",
+      "totalPenalty": 119,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 317,
+      "wins": 87,
+      "losses": 230,
+      "winRate": "27.4",
+      "finalCredits": 1,
+      "maxCredits": 346,
+      "avgClicks": "4.7",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 95,
+      "wins": 27,
+      "losses": 68,
+      "winRate": "28.4",
+      "finalCredits": 1,
+      "maxCredits": 422,
+      "avgClicks": "5.1",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 84,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 365,
+      "wins": 41,
+      "losses": 324,
+      "winRate": "11.2",
+      "finalCredits": 8,
+      "maxCredits": 10226,
+      "avgClicks": "3.2",
+      "avgDiamonds": "0.4",
+      "totalPenalty": 8404,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 99,
+      "wins": 21,
+      "losses": 78,
+      "winRate": "21.2",
+      "finalCredits": 3,
+      "maxCredits": 313,
+      "avgClicks": "4.7",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 77,
+      "wins": 22,
+      "losses": 55,
+      "winRate": "28.6",
+      "finalCredits": 3,
+      "maxCredits": 1010,
+      "avgClicks": "4.6",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 317,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 346,
+      "wins": 96,
+      "losses": 250,
+      "winRate": "27.7",
+      "finalCredits": 8,
+      "maxCredits": 372,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 96,
+      "wins": 26,
+      "losses": 70,
+      "winRate": "27.1",
+      "finalCredits": 0,
+      "maxCredits": 1134,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 406,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 78,
+      "wins": 22,
+      "losses": 56,
+      "winRate": "28.2",
+      "finalCredits": 1,
+      "maxCredits": 413,
+      "avgClicks": "4.0",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 28,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 53,
+      "wins": 17,
+      "losses": 36,
+      "winRate": "32.1",
+      "finalCredits": 6,
+      "maxCredits": 756,
+      "avgClicks": "4.9",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 172,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 105,
+      "wins": 28,
+      "losses": 77,
+      "winRate": "26.7",
+      "finalCredits": 9,
+      "maxCredits": 541,
+      "avgClicks": "4.1",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 56,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 389,
+      "wins": 109,
+      "losses": 280,
+      "winRate": "28.0",
+      "finalCredits": 7,
+      "maxCredits": 380,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 462,
+      "wins": 131,
+      "losses": 331,
+      "winRate": "28.4",
+      "finalCredits": 3,
+      "maxCredits": 345,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 358,
+      "wins": 107,
+      "losses": 251,
+      "winRate": "29.9",
+      "finalCredits": 2,
+      "maxCredits": 468,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 70,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 83,
+      "wins": 23,
+      "losses": 60,
+      "winRate": "27.7",
+      "finalCredits": 1,
+      "maxCredits": 437,
+      "avgClicks": "4.3",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 49,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 78,
+      "wins": 24,
+      "losses": 54,
+      "winRate": "30.8",
+      "finalCredits": 2,
+      "maxCredits": 1308,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 215,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 930,
+      "wins": 142,
+      "losses": 788,
+      "winRate": "15.3",
+      "finalCredits": 8,
+      "maxCredits": 15507,
+      "avgClicks": "3.6",
+      "avgDiamonds": "0.5",
+      "totalPenalty": 13761,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 206,
+      "wins": 60,
+      "losses": 146,
+      "winRate": "29.1",
+      "finalCredits": 1,
+      "maxCredits": 401,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 63,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 68,
+      "wins": 17,
+      "losses": 51,
+      "winRate": "25.0",
+      "finalCredits": 2,
+      "maxCredits": 411,
+      "avgClicks": "3.8",
+      "avgDiamonds": "0.7",
+      "totalPenalty": 70,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 112,
+      "wins": 25,
+      "losses": 87,
+      "winRate": "22.3",
+      "finalCredits": 5,
+      "maxCredits": 363,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 124,
+      "wins": 33,
+      "losses": 91,
+      "winRate": "26.6",
+      "finalCredits": 4,
+      "maxCredits": 717,
+      "avgClicks": "4.3",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 264,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 350,
+      "wins": 97,
+      "losses": 253,
+      "winRate": "27.7",
+      "finalCredits": 1,
+      "maxCredits": 352,
+      "avgClicks": "4.7",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 128,
+      "wins": 25,
+      "losses": 103,
+      "winRate": "19.5",
+      "finalCredits": 8,
+      "maxCredits": 5562,
+      "avgClicks": "3.5",
+      "avgDiamonds": "0.6",
+      "totalPenalty": 2145,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 280,
+      "wins": 76,
+      "losses": 204,
+      "winRate": "27.1",
+      "finalCredits": 8,
+      "maxCredits": 352,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 376,
+      "wins": 105,
+      "losses": 271,
+      "winRate": "27.9",
+      "finalCredits": 5,
+      "maxCredits": 377,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 185,
+      "wins": 47,
+      "losses": 138,
+      "winRate": "25.4",
+      "finalCredits": 1,
+      "maxCredits": 323,
+      "avgClicks": "4.6",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 260,
+      "wins": 76,
+      "losses": 184,
+      "winRate": "29.2",
+      "finalCredits": 4,
+      "maxCredits": 500,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 56,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 256,
+      "wins": 75,
+      "losses": 181,
+      "winRate": "29.3",
+      "finalCredits": 7,
+      "maxCredits": 409,
+      "avgClicks": "4.6",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 98,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 105,
+      "wins": 23,
+      "losses": 82,
+      "winRate": "21.9",
+      "finalCredits": 9,
+      "maxCredits": 373,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.7",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 106,
+      "wins": 28,
+      "losses": 78,
+      "winRate": "26.4",
+      "finalCredits": 1,
+      "maxCredits": 684,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 231,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 445,
+      "wins": 126,
+      "losses": 319,
+      "winRate": "28.3",
+      "finalCredits": 8,
+      "maxCredits": 323,
+      "avgClicks": "4.3",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 105,
+      "wins": 28,
+      "losses": 77,
+      "winRate": "26.7",
+      "finalCredits": 5,
+      "maxCredits": 637,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 98,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 146,
+      "wins": 38,
+      "losses": 108,
+      "winRate": "26.0",
+      "finalCredits": 1,
+      "maxCredits": 633,
+      "avgClicks": "4.3",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 161,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 166,
+      "wins": 42,
+      "losses": 124,
+      "winRate": "25.3",
+      "finalCredits": 4,
+      "maxCredits": 497,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 259,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 182,
+      "wins": 50,
+      "losses": 132,
+      "winRate": "27.5",
+      "finalCredits": 0,
+      "maxCredits": 512,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 182,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 197,
+      "wins": 50,
+      "losses": 147,
+      "winRate": "25.4",
+      "finalCredits": 6,
+      "maxCredits": 978,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 430,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 102,
+      "wins": 22,
+      "losses": 80,
+      "winRate": "21.6",
+      "finalCredits": 6,
+      "maxCredits": 346,
+      "avgClicks": "4.9",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 170,
+      "wins": 48,
+      "losses": 122,
+      "winRate": "28.2",
+      "finalCredits": 2,
+      "maxCredits": 552,
+      "avgClicks": "4.3",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 126,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 158,
+      "wins": 46,
+      "losses": 112,
+      "winRate": "29.1",
+      "finalCredits": 0,
+      "maxCredits": 421,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 91,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 163,
+      "wins": 44,
+      "losses": 119,
+      "winRate": "27.0",
+      "finalCredits": 0,
+      "maxCredits": 529,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 182,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 122,
+      "wins": 33,
+      "losses": 89,
+      "winRate": "27.0",
+      "finalCredits": 2,
+      "maxCredits": 923,
+      "avgClicks": "4.6",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 450,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 168,
+      "wins": 42,
+      "losses": 126,
+      "winRate": "25.0",
+      "finalCredits": 6,
+      "maxCredits": 309,
+      "avgClicks": "4.8",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 45,
+      "wins": 14,
+      "losses": 31,
+      "winRate": "31.1",
+      "finalCredits": 3,
+      "maxCredits": 713,
+      "avgClicks": "5.0",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 173,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 201,
+      "wins": 61,
+      "losses": 140,
+      "winRate": "30.3",
+      "finalCredits": 3,
+      "maxCredits": 1355,
+      "avgClicks": "4.2",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 319,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 112,
+      "wins": 30,
+      "losses": 82,
+      "winRate": "26.8",
+      "finalCredits": 1,
+      "maxCredits": 490,
+      "avgClicks": "4.1",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 98,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 102,
+      "wins": 22,
+      "losses": 80,
+      "winRate": "21.6",
+      "finalCredits": 6,
+      "maxCredits": 313,
+      "avgClicks": "4.3",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 145,
+      "wins": 35,
+      "losses": 110,
+      "winRate": "24.1",
+      "finalCredits": 5,
+      "maxCredits": 313,
+      "avgClicks": "4.2",
+      "avgDiamonds": "0.7",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 200,
+      "wins": 53,
+      "losses": 147,
+      "winRate": "26.5",
+      "finalCredits": 2,
+      "maxCredits": 1140,
+      "avgClicks": "4.2",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 600,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 218,
+      "wins": 66,
+      "losses": 152,
+      "winRate": "30.3",
+      "finalCredits": 9,
+      "maxCredits": 730,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 115,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 679,
+      "wins": 144,
+      "losses": 535,
+      "winRate": "21.2",
+      "finalCredits": 6,
+      "maxCredits": 7599,
+      "avgClicks": "4.0",
+      "avgDiamonds": "0.7",
+      "totalPenalty": 6731,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 143,
+      "wins": 40,
+      "losses": 103,
+      "winRate": "28.0",
+      "finalCredits": 0,
+      "maxCredits": 549,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 119,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 330,
+      "wins": 91,
+      "losses": 239,
+      "winRate": "27.6",
+      "finalCredits": 3,
+      "maxCredits": 351,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 708,
+      "wins": 212,
+      "losses": 496,
+      "winRate": "29.9",
+      "finalCredits": 5,
+      "maxCredits": 404,
+      "avgClicks": "4.3",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 63,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 300,
+      "wins": 82,
+      "losses": 218,
+      "winRate": "27.3",
+      "finalCredits": 6,
+      "maxCredits": 379,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 123,
+      "wins": 35,
+      "losses": 88,
+      "winRate": "28.5",
+      "finalCredits": 5,
+      "maxCredits": 548,
+      "avgClicks": "4.6",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 49,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 99,
+      "wins": 28,
+      "losses": 71,
+      "winRate": "28.3",
+      "finalCredits": 9,
+      "maxCredits": 438,
+      "avgClicks": "4.8",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 70,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 184,
+      "wins": 50,
+      "losses": 134,
+      "winRate": "27.2",
+      "finalCredits": 4,
+      "maxCredits": 471,
+      "avgClicks": "4.7",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 105,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 188,
+      "wins": 49,
+      "losses": 139,
+      "winRate": "26.1",
+      "finalCredits": 0,
+      "maxCredits": 781,
+      "avgClicks": "4.2",
+      "avgDiamonds": "0.7",
+      "totalPenalty": 284,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 67,
+      "wins": 19,
+      "losses": 48,
+      "winRate": "28.4",
+      "finalCredits": 7,
+      "maxCredits": 404,
+      "avgClicks": "4.6",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 63,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 120,
+      "wins": 36,
+      "losses": 84,
+      "winRate": "30.0",
+      "finalCredits": 8,
+      "maxCredits": 1228,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 258,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 185,
+      "wins": 47,
+      "losses": 138,
+      "winRate": "25.4",
+      "finalCredits": 1,
+      "maxCredits": 339,
+      "avgClicks": "4.7",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 695,
+      "wins": 200,
+      "losses": 495,
+      "winRate": "28.8",
+      "finalCredits": 0,
+      "maxCredits": 626,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 280,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 174,
+      "wins": 51,
+      "losses": 123,
+      "winRate": "29.3",
+      "finalCredits": 0,
+      "maxCredits": 400,
+      "avgClicks": "4.7",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 56,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 116,
+      "wins": 37,
+      "losses": 79,
+      "winRate": "31.9",
+      "finalCredits": 4,
+      "maxCredits": 773,
+      "avgClicks": "4.6",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 94,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 162,
+      "wins": 40,
+      "losses": 122,
+      "winRate": "24.7",
+      "finalCredits": 0,
+      "maxCredits": 300,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 66,
+      "wins": 11,
+      "losses": 55,
+      "winRate": "16.7",
+      "finalCredits": 3,
+      "maxCredits": 303,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 195,
+      "wins": 49,
+      "losses": 146,
+      "winRate": "25.1",
+      "finalCredits": 0,
+      "maxCredits": 4097,
+      "avgClicks": "3.9",
+      "avgDiamonds": "0.7",
+      "totalPenalty": 1741,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 155,
+      "wins": 38,
+      "losses": 117,
+      "winRate": "24.5",
+      "finalCredits": 4,
+      "maxCredits": 300,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 441,
+      "wins": 124,
+      "losses": 317,
+      "winRate": "28.1",
+      "finalCredits": 8,
+      "maxCredits": 761,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 679,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 97,
+      "wins": 25,
+      "losses": 72,
+      "winRate": "25.8",
+      "finalCredits": 6,
+      "maxCredits": 695,
+      "avgClicks": "4.9",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 140,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 31,
+      "wins": 8,
+      "losses": 23,
+      "winRate": "25.8",
+      "finalCredits": 8,
+      "maxCredits": 565,
+      "avgClicks": "4.9",
+      "avgDiamonds": "1.0",
+      "totalPenalty": 105,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 84,
+      "wins": 23,
+      "losses": 61,
+      "winRate": "27.4",
+      "finalCredits": 1,
+      "maxCredits": 1214,
+      "avgClicks": "4.2",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 383,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 126,
+      "wins": 30,
+      "losses": 96,
+      "winRate": "23.8",
+      "finalCredits": 3,
+      "maxCredits": 495,
+      "avgClicks": "4.1",
+      "avgDiamonds": "0.7",
+      "totalPenalty": 203,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 375,
+      "wins": 111,
+      "losses": 264,
+      "winRate": "29.6",
+      "finalCredits": 5,
+      "maxCredits": 829,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 217,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 194,
+      "wins": 54,
+      "losses": 140,
+      "winRate": "27.8",
+      "finalCredits": 4,
+      "maxCredits": 420,
+      "avgClicks": "4.6",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 98,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 78,
+      "wins": 23,
+      "losses": 55,
+      "winRate": "29.5",
+      "finalCredits": 2,
+      "maxCredits": 1249,
+      "avgClicks": "3.8",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 70,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 84,
+      "wins": 25,
+      "losses": 59,
+      "winRate": "29.8",
+      "finalCredits": 8,
+      "maxCredits": 765,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 216,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 313,
+      "wins": 86,
+      "losses": 227,
+      "winRate": "27.5",
+      "finalCredits": 8,
+      "maxCredits": 391,
+      "avgClicks": "4.7",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 113,
+      "wins": 30,
+      "losses": 83,
+      "winRate": "26.5",
+      "finalCredits": 0,
+      "maxCredits": 2712,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 341,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 129,
+      "wins": 30,
+      "losses": 99,
+      "winRate": "23.3",
+      "finalCredits": 0,
+      "maxCredits": 300,
+      "avgClicks": "4.0",
+      "avgDiamonds": "0.7",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 66,
+      "wins": 17,
+      "losses": 49,
+      "winRate": "25.8",
+      "finalCredits": 9,
+      "maxCredits": 538,
+      "avgClicks": "4.6",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 98,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 79,
+      "wins": 15,
+      "losses": 64,
+      "winRate": "19.0",
+      "finalCredits": 5,
+      "maxCredits": 336,
+      "avgClicks": "4.1",
+      "avgDiamonds": "0.7",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 119,
+      "wins": 32,
+      "losses": 87,
+      "winRate": "26.9",
+      "finalCredits": 0,
+      "maxCredits": 2371,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 700,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 120,
+      "wins": 35,
+      "losses": 85,
+      "winRate": "29.2",
+      "finalCredits": 0,
+      "maxCredits": 422,
+      "avgClicks": "4.9",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 38,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 157,
+      "wins": 45,
+      "losses": 112,
+      "winRate": "28.7",
+      "finalCredits": 7,
+      "maxCredits": 592,
+      "avgClicks": "4.6",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 98,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 394,
+      "wins": 118,
+      "losses": 276,
+      "winRate": "29.9",
+      "finalCredits": 0,
+      "maxCredits": 1189,
+      "avgClicks": "4.3",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 322,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 32,
+      "wins": 9,
+      "losses": 23,
+      "winRate": "28.1",
+      "finalCredits": 3,
+      "maxCredits": 414,
+      "avgClicks": "4.8",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 49,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 129,
+      "wins": 30,
+      "losses": 99,
+      "winRate": "23.3",
+      "finalCredits": 0,
+      "maxCredits": 329,
+      "avgClicks": "4.8",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 292,
+      "wins": 83,
+      "losses": 209,
+      "winRate": "28.4",
+      "finalCredits": 0,
+      "maxCredits": 434,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 133,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 135,
+      "wins": 32,
+      "losses": 103,
+      "winRate": "23.7",
+      "finalCredits": 6,
+      "maxCredits": 300,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 115,
+      "wins": 27,
+      "losses": 88,
+      "winRate": "23.5",
+      "finalCredits": 0,
+      "maxCredits": 596,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 224,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 115,
+      "wins": 31,
+      "losses": 84,
+      "winRate": "27.0",
+      "finalCredits": 2,
+      "maxCredits": 446,
+      "avgClicks": "5.0",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 161,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 177,
+      "wins": 50,
+      "losses": 127,
+      "winRate": "28.2",
+      "finalCredits": 0,
+      "maxCredits": 409,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 71,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 199,
+      "wins": 54,
+      "losses": 145,
+      "winRate": "27.1",
+      "finalCredits": 2,
+      "maxCredits": 1353,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 671,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 379,
+      "wins": 110,
+      "losses": 269,
+      "winRate": "29.0",
+      "finalCredits": 9,
+      "maxCredits": 676,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 168,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 153,
+      "wins": 37,
+      "losses": 116,
+      "winRate": "24.2",
+      "finalCredits": 2,
+      "maxCredits": 597,
+      "avgClicks": "4.7",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 280,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 113,
+      "wins": 33,
+      "losses": 80,
+      "winRate": "29.2",
+      "finalCredits": 2,
+      "maxCredits": 420,
+      "avgClicks": "4.8",
+      "avgDiamonds": "1.0",
+      "totalPenalty": 63,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 241,
+      "wins": 64,
+      "losses": 177,
+      "winRate": "26.6",
+      "finalCredits": 2,
+      "maxCredits": 388,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 141,
+      "wins": 40,
+      "losses": 101,
+      "winRate": "28.4",
+      "finalCredits": 0,
+      "maxCredits": 1307,
+      "avgClicks": "4.2",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 438,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 347,
+      "wins": 103,
+      "losses": 244,
+      "winRate": "29.7",
+      "finalCredits": 9,
+      "maxCredits": 468,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 126,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 148,
+      "wins": 36,
+      "losses": 112,
+      "winRate": "24.3",
+      "finalCredits": 8,
+      "maxCredits": 344,
+      "avgClicks": "4.3",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 139,
+      "wins": 35,
+      "losses": 104,
+      "winRate": "25.2",
+      "finalCredits": 8,
+      "maxCredits": 649,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 217,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 207,
+      "wins": 64,
+      "losses": 143,
+      "winRate": "30.9",
+      "finalCredits": 0,
+      "maxCredits": 759,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 236,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 644,
+      "wins": 193,
+      "losses": 451,
+      "winRate": "30.0",
+      "finalCredits": 7,
+      "maxCredits": 403,
+      "avgClicks": "4.6",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 28,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 49,
+      "wins": 13,
+      "losses": 36,
+      "winRate": "26.5",
+      "finalCredits": 2,
+      "maxCredits": 482,
+      "avgClicks": "4.0",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 35,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 156,
+      "wins": 40,
+      "losses": 116,
+      "winRate": "25.6",
+      "finalCredits": 6,
+      "maxCredits": 865,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 614,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 115,
+      "wins": 26,
+      "losses": 89,
+      "winRate": "22.6",
+      "finalCredits": 8,
+      "maxCredits": 326,
+      "avgClicks": "4.6",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 109,
+      "wins": 31,
+      "losses": 78,
+      "winRate": "28.4",
+      "finalCredits": 2,
+      "maxCredits": 416,
+      "avgClicks": "4.1",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 14,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 102,
+      "wins": 24,
+      "losses": 78,
+      "winRate": "23.5",
+      "finalCredits": 4,
+      "maxCredits": 449,
+      "avgClicks": "4.0",
+      "avgDiamonds": "0.7",
+      "totalPenalty": 182,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 64,
+      "wins": 23,
+      "losses": 41,
+      "winRate": "35.9",
+      "finalCredits": 0,
+      "maxCredits": 1219,
+      "avgClicks": "4.3",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 319,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 258,
+      "wins": 73,
+      "losses": 185,
+      "winRate": "28.3",
+      "finalCredits": 5,
+      "maxCredits": 983,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 517,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 178,
+      "wins": 45,
+      "losses": 133,
+      "winRate": "25.3",
+      "finalCredits": 5,
+      "maxCredits": 391,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 86,
+      "wins": 21,
+      "losses": 65,
+      "winRate": "24.4",
+      "finalCredits": 1,
+      "maxCredits": 539,
+      "avgClicks": "4.3",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 161,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 340,
+      "wins": 101,
+      "losses": 239,
+      "winRate": "29.7",
+      "finalCredits": 0,
+      "maxCredits": 401,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 115,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 102,
+      "wins": 22,
+      "losses": 80,
+      "winRate": "21.6",
+      "finalCredits": 6,
+      "maxCredits": 390,
+      "avgClicks": "3.9",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 248,
+      "wins": 70,
+      "losses": 178,
+      "winRate": "28.2",
+      "finalCredits": 4,
+      "maxCredits": 419,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 140,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 114,
+      "wins": 31,
+      "losses": 83,
+      "winRate": "27.2",
+      "finalCredits": 0,
+      "maxCredits": 995,
+      "avgClicks": "4.1",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 388,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 270,
+      "wins": 73,
+      "losses": 197,
+      "winRate": "27.0",
+      "finalCredits": 9,
+      "maxCredits": 342,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 277,
+      "wins": 77,
+      "losses": 200,
+      "winRate": "27.8",
+      "finalCredits": 9,
+      "maxCredits": 407,
+      "avgClicks": "4.6",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 161,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 109,
+      "wins": 30,
+      "losses": 79,
+      "winRate": "27.5",
+      "finalCredits": 0,
+      "maxCredits": 713,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 280,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 101,
+      "wins": 32,
+      "losses": 69,
+      "winRate": "31.7",
+      "finalCredits": 4,
+      "maxCredits": 1452,
+      "avgClicks": "4.6",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 661,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 264,
+      "wins": 71,
+      "losses": 193,
+      "winRate": "26.9",
+      "finalCredits": 3,
+      "maxCredits": 324,
+      "avgClicks": "4.3",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 243,
+      "wins": 72,
+      "losses": 171,
+      "winRate": "29.6",
+      "finalCredits": 9,
+      "maxCredits": 403,
+      "avgClicks": "4.8",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 35,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 136,
+      "wins": 41,
+      "losses": 95,
+      "winRate": "30.1",
+      "finalCredits": 3,
+      "maxCredits": 956,
+      "avgClicks": "4.3",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 239,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 158,
+      "wins": 39,
+      "losses": 119,
+      "winRate": "24.7",
+      "finalCredits": 7,
+      "maxCredits": 323,
+      "avgClicks": "4.6",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 320,
+      "wins": 97,
+      "losses": 223,
+      "winRate": "30.3",
+      "finalCredits": 4,
+      "maxCredits": 711,
+      "avgClicks": "4.3",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 215,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 190,
+      "wins": 47,
+      "losses": 143,
+      "winRate": "24.7",
+      "finalCredits": 2,
+      "maxCredits": 778,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 644,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 224,
+      "wins": 67,
+      "losses": 157,
+      "winRate": "29.9",
+      "finalCredits": 4,
+      "maxCredits": 421,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 42,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 63,
+      "wins": 17,
+      "losses": 46,
+      "winRate": "27.0",
+      "finalCredits": 2,
+      "maxCredits": 502,
+      "avgClicks": "4.0",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 35,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 138,
+      "wins": 43,
+      "losses": 95,
+      "winRate": "31.2",
+      "finalCredits": 0,
+      "maxCredits": 1345,
+      "avgClicks": "4.1",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 238,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 129,
+      "wins": 30,
+      "losses": 99,
+      "winRate": "23.3",
+      "finalCredits": 0,
+      "maxCredits": 314,
+      "avgClicks": "4.6",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 79,
+      "wins": 15,
+      "losses": 64,
+      "winRate": "19.0",
+      "finalCredits": 5,
+      "maxCredits": 300,
+      "avgClicks": "5.0",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 195,
+      "wins": 50,
+      "losses": 145,
+      "winRate": "25.6",
+      "finalCredits": 0,
+      "maxCredits": 390,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 0,
+      "tiersReached": [
+        "bronze"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 171,
+      "wins": 43,
+      "losses": 128,
+      "winRate": "25.1",
+      "finalCredits": 2,
+      "maxCredits": 2956,
+      "avgClicks": "4.0",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 1354,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 292,
+      "wins": 71,
+      "losses": 221,
+      "winRate": "24.3",
+      "finalCredits": 5,
+      "maxCredits": 679,
+      "avgClicks": "4.7",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 525,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 71,
+      "wins": 23,
+      "losses": 48,
+      "winRate": "32.4",
+      "finalCredits": 6,
+      "maxCredits": 1365,
+      "avgClicks": "4.4",
+      "avgDiamonds": "0.9",
+      "totalPenalty": 646,
+      "tiersReached": [
+        "bronze",
+        "silver",
+        "gold",
+        "diamond"
+      ],
+      "bankrupt": true
+    },
+    {
+      "strategy": "two_diamonds",
+      "games": 87,
+      "wins": 25,
+      "losses": 62,
+      "winRate": "28.7",
+      "finalCredits": 3,
+      "maxCredits": 415,
+      "avgClicks": "4.5",
+      "avgDiamonds": "0.8",
+      "totalPenalty": 42,
+      "tiersReached": [
+        "bronze",
+        "silver"
+      ],
+      "bankrupt": true
+    }
+  ]
+}
