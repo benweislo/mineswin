@@ -5,14 +5,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
   <title>MINESWIN</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💎</text></svg>">
-  <link rel="manifest" href="manifest.json">
-  <meta name="theme-color" content="#08080e">
+  <meta name="theme-color" content="#0a0a18">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <link rel="apple-touch-icon" href="icons/icon-192.svg">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <!-- Floating glass mines background -->
+  <div id="floating-mines">
+    <div class="floating-mine" style="--size:35px;--x:5%;--duration:25s;--delay:0s;--drift:20px;--opacity:0.3"></div>
+    <div class="floating-mine" style="--size:50px;--x:15%;--duration:30s;--delay:3s;--drift:-15px;--opacity:0.2"></div>
+    <div class="floating-mine" style="--size:28px;--x:25%;--duration:20s;--delay:8s;--drift:25px;--opacity:0.35"></div>
+    <div class="floating-mine" style="--size:45px;--x:38%;--duration:28s;--delay:2s;--drift:-20px;--opacity:0.15"></div>
+    <div class="floating-mine" style="--size:32px;--x:48%;--duration:22s;--delay:12s;--drift:10px;--opacity:0.3"></div>
+    <div class="floating-mine" style="--size:55px;--x:62%;--duration:35s;--delay:5s;--drift:-30px;--opacity:0.15"></div>
+    <div class="floating-mine" style="--size:25px;--x:72%;--duration:18s;--delay:15s;--drift:15px;--opacity:0.35"></div>
+    <div class="floating-mine" style="--size:42px;--x:82%;--duration:26s;--delay:7s;--drift:-25px;--opacity:0.2"></div>
+    <div class="floating-mine" style="--size:30px;--x:92%;--duration:24s;--delay:10s;--drift:20px;--opacity:0.3"></div>
+    <div class="floating-mine" style="--size:38px;--x:42%;--duration:32s;--delay:18s;--drift:-10px;--opacity:0.2"></div>
+    <div class="floating-mine" style="--size:48px;--x:55%;--duration:27s;--delay:1s;--drift:30px;--opacity:0.2"></div>
+    <div class="floating-mine" style="--size:33px;--x:20%;--duration:23s;--delay:14s;--drift:-20px;--opacity:0.25"></div>
+  </div>
+
   <div id="app">
     <header>
       <div class="header-row">
@@ -111,11 +125,6 @@
     <div id="message"></div>
   </div>
 
-  <script>
-    if ('serviceWorker' in navigator) {
-      navigator.serviceWorker.register('sw.js');
-    }
-  </script>
   <script src="js/devlog.js"></script>
   <script src="js/game.js"></script>
   <script src="js/audio.js"></script>
